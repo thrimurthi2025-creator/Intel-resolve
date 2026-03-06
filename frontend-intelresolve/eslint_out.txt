@@ -1,0 +1,7 @@
+﻿
+D:\intelresolve\frontend\src\pages\user\ComplaintForm.jsx
+   20:10  error    'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                    no-unused-vars
+  159:6   warning  React Hook useEffect has a missing dependency: 'handleSearch'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+Γ£û 2 problems (1 error, 1 warning)
+
